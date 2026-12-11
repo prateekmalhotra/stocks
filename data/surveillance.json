@@ -1,8 +1,8 @@
 {
   "portfolio_type": "defensive",
   "portfolio_label": "Fidelity (Defensive Fortress)",
-  "last_run_date": "2026-12-04",
-  "last_run_timestamp": "2026-12-04T08:54:29.125711",
+  "last_run_date": "2026-12-11",
+  "last_run_timestamp": "2026-12-11T07:57:53.478233",
   "status": "OPTIMAL",
   "status_display": "COUNCIL AUDIT ACTIVE \u2022 ALL HOLDINGS INTACT",
   "action_required": false,
@@ -28,38 +28,38 @@
     "cash_directive": "Market froth (Shiller CAPE 35.5x) warrants expanding cash reserves toward 20.56%.",
     "formula_description": "Senior US Treasury Buffer (20.56%) derived mathematically from S&P 500 Shiller CAPE (35.5x vs 18.0x baseline), Buffett Indicator (198.5%), and +20.00% weighted Margin of Safety."
   },
-  "next_scheduled_run": "2026-12-11",
+  "next_scheduled_run": "2026-12-18",
   "holdings_health": [],
   "top_watchlist_on_radar": [
     {
       "ticker": "META",
       "company_name": "Meta Platforms, Inc.",
-      "price": 627.51,
+      "price": 649.34,
       "fair_value": 1009.78,
-      "mos_pct": 60.92,
-      "expected_irr": 41.9,
-      "kelly_edge": 54.51,
+      "mos_pct": 55.51,
+      "expected_irr": 40.1,
+      "kelly_edge": 53.48,
       "moat_score": 9.7
     },
     {
       "ticker": "ADBE",
       "company_name": "Adobe Inc",
-      "price": 217.81,
+      "price": 204.01,
       "fair_value": 472.06,
-      "mos_pct": 116.73,
-      "expected_irr": 58.1,
-      "kelly_edge": 51.56,
+      "mos_pct": 131.39,
+      "expected_irr": 63.0,
+      "kelly_edge": 52.79,
       "moat_score": 9.5
     },
     {
-      "ticker": "PDD",
-      "company_name": "PDD Holdings Inc. (Temu)",
-      "price": 85.33,
-      "fair_value": 182.24,
-      "mos_pct": 113.57,
-      "expected_irr": 67.7,
-      "kelly_edge": 45.47,
-      "moat_score": 9.2
+      "ticker": "NOW",
+      "company_name": "ServiceNow, Inc",
+      "price": 79.95,
+      "fair_value": 166.27,
+      "mos_pct": 107.97,
+      "expected_irr": 56.6,
+      "kelly_edge": 46.15,
+      "moat_score": 9.3
     }
   ],
   "rebalance_proposals": [],
