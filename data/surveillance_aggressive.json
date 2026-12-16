@@ -1,8 +1,8 @@
 {
   "portfolio_type": "aggressive",
   "portfolio_label": "Wealthsimple (Aggressive Alpha)",
-  "last_run_date": "2026-12-10",
-  "last_run_timestamp": "2026-12-10T06:00:35.247281",
+  "last_run_date": "2026-12-16",
+  "last_run_timestamp": "2026-12-16T22:50:13.319338",
   "status": "OPTIMAL",
   "status_display": "COUNCIL AUDIT ACTIVE \u2022 ALL HOLDINGS INTACT",
   "action_required": false,
@@ -28,37 +28,37 @@
     "cash_directive": "Market froth (Shiller CAPE 35.5x) warrants expanding cash reserves toward 18.56%.",
     "formula_description": "Tactical Strike Reserve (18.56%) derived mathematically from S&P 500 Shiller CAPE (35.5x vs 18.0x baseline), Buffett Indicator (198.5%), and +20.00% weighted Margin of Safety."
   },
-  "next_scheduled_run": "2026-12-17",
+  "next_scheduled_run": "2026-12-23",
   "holdings_health": [],
   "top_watchlist_on_radar": [
     {
-      "ticker": "META",
-      "company_name": "Meta Platforms, Inc.",
-      "price": 651.17,
-      "fair_value": 1009.78,
-      "mos_pct": 55.07,
-      "expected_irr": 40.0,
-      "kelly_edge": 53.39,
-      "moat_score": 9.7
-    },
-    {
       "ticker": "ADBE",
       "company_name": "Adobe Inc",
-      "price": 208.1,
+      "price": 201.28,
       "fair_value": 472.06,
-      "mos_pct": 126.84,
-      "expected_irr": 61.5,
-      "kelly_edge": 52.43,
+      "mos_pct": 134.53,
+      "expected_irr": 64.0,
+      "kelly_edge": 53.03,
       "moat_score": 9.5
+    },
+    {
+      "ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "price": 677.91,
+      "fair_value": 1009.78,
+      "mos_pct": 48.95,
+      "expected_irr": 37.9,
+      "kelly_edge": 52.11,
+      "moat_score": 9.7
     },
     {
       "ticker": "NOW",
       "company_name": "ServiceNow, Inc",
-      "price": 83.98,
+      "price": 75.91,
       "fair_value": 166.27,
-      "mos_pct": 97.99,
-      "expected_irr": 53.3,
-      "kelly_edge": 44.99,
+      "mos_pct": 119.04,
+      "expected_irr": 60.3,
+      "kelly_edge": 47.3,
       "moat_score": 9.3
     }
   ],
